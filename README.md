@@ -12,17 +12,6 @@ This repository reflects my **consistent SQL learning journey** and my preparati
 
 ---
 
-## 🗂 Repository Structure
-
-SQL-Daily-Practice/
-├── Hackerrank/
-├── Leetcode/
-├── StrataScratch/
-├── README.md
-└── LICENSE
-
----
-
 ## 🧠 Topics Covered
 
 - SELECT, WHERE, CASE
